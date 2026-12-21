@@ -213,7 +213,7 @@ importers:
         version: 8.73.0(eslint@10.16.0)(typescript@5.9.3)
       '@vercel/ncc':
         specifier: ^0.45.0
-        version: 0.45.0
+        version: 0.45.1
       eslint:
         specifier: ^10.0.0
         version: 10.16.0
@@ -692,8 +692,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vercel/ncc@0.45.0':
-    resolution: {integrity: sha512-8zPi1yO2mHpoKTD+e+Bf0ZT3e+sWHSOyGapm9s7b5R0gxJi3CiFTqmeQiMEyu6ejrz2s09M8JkEoUaTWjBJPQQ==}
+  '@vercel/ncc@0.45.1':
+    resolution: {integrity: sha512-hLLY3cTTbbTWDp2s358gihg7ALksYsd+CmwEC1vweK78kL4M30VZg5Uwqw9y0LwZmF0Awtbt/7ZQI54gWja9Ug==}
     hasBin: true
 
   acorn-jsx@5.3.2:
@@ -2347,7 +2347,7 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.13.0':
     optional: true
 
-  '@vercel/ncc@0.45.0': {}
+  '@vercel/ncc@0.45.1': {}
 
   acorn-jsx@5.3.2(acorn@8.19.0):
     dependencies:
