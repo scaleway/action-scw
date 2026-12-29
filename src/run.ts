@@ -46,7 +46,7 @@ const parseCmdArgs = (args: string) =>
     return arg
   })
 
-export const run = async (args: string | string[], cliPath = 'scw') => {
+export const run = async (args: string | string[], cliPath: string) => {
   let cmdArgs = ['-o=json']
   if (core.isDebug()) {
     cmdArgs.push('--debug')

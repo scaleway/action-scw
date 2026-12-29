@@ -23,7 +23,7 @@ export const importConfig = (): Args => ({
   saveConfig: false,
 })
 
-export const saveConfig = async (args: Args, cliPath?: string) => {
+export const saveConfig = async (args: Args, cliPath: string) => {
   await run(
     [
       'init',
