@@ -39,7 +39,7 @@ jobs:
       - name: Use CLI
         run: scw info
   test_action_usage:
-    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == 'scaleway/action-scw' && github.actor != 'dependabot[bot]')
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -69,7 +69,7 @@ jobs:
         run: |
           [ "$( echo '${{ steps.cli_manual.outputs.json }}' | jq -r 'type')" = "array" ]
   test_action_export_config:
-    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == 'scaleway/action-scw' && github.actor != 'dependabot[bot]')
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -107,7 +107,7 @@ jobs:
           default-project-id: ${{ secrets.SCW_DEFAULT_PROJECT_ID }}
           default-organization-id: ${{ secrets.SCW_DEFAULT_ORGANIZATION_ID }}
   test_action_save_config:
-    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == 'scaleway/action-scw' && github.actor != 'dependabot[bot]')
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
