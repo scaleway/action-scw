@@ -109,6 +109,7 @@ export const fillEnv = (args: Args) => {
     process.env.SCW_ACCESS_KEY = args.accessKey
   }
   if (args.secretKey) {
+    core.setSecret(args.secretKey)
     process.env.SCW_SECRET_KEY = args.secretKey
   }
   if (args.defaultOrganizationID) {
