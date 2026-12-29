@@ -36319,7 +36319,7 @@ const parseCmdArgs = (args) => (0,shell_quote.parse)(args).map(arg => {
     }
     return arg;
 });
-const run = async (args, cliPath = 'scw') => {
+const run = async (args, cliPath) => {
     let cmdArgs = ['-o=json'];
     if (isDebug()) {
         cmdArgs.push('--debug');
@@ -36438,7 +36438,7 @@ const main = async () => {
         exportConfig(args);
     }
     if (args.saveConfig) {
-        await saveConfig(args);
+        await saveConfig(args, external_path_namespaceObject.join(cliPath, 'scw'));
     }
 };
 // eslint-disable-next-line @typescript-eslint/no-floating-promises

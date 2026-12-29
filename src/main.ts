@@ -54,7 +54,7 @@ export const main = async () => {
   }
 
   if (args.saveConfig) {
-    await saveConfig(args)
+    await saveConfig(args, path.join(cliPath, 'scw'))
   }
 }
 
