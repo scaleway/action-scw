@@ -34,7 +34,7 @@
     "@scaleway/eslint-config-react": "^5.2.14",
     "@types/node": "^26.6.6",
     "@types/shell-quote": "^1.7.5",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "@typescript/native": "npm:typescript@^7.0.0",
     "@vercel/ncc": "^0.45.0",
     "eslint": "^10.0.0",
